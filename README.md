@@ -32,7 +32,7 @@ Users should be able to:
 
 ### Links
 
-- Live Site URL: [View Live Demo](http://localhost:8000)
+- Live Site URL: [View Live Demo](https://optimus-prime003.github.io/advice-generator-app-main/)
 
 ## My Process
 
